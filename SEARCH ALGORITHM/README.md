@@ -1,4 +1,4 @@
-## 🔍 Search & Optimization Algorithm (Fuzzy Logic Evaluation)
+## Search & Optimization Algorithm (Fuzzy Logic Evaluation)
 
 Meskipun sistem ini beroperasi menggunakan logika fuzzy (bukan algoritma pencarian jalur graf seperti *A\** atau *Dijkstra*), dalam konteks kecerdasan buatan (*Artificial Intelligence*), fungsi kendali fuzzy dalam skrip ini bertindak sebagai **State Evaluation & Space Search Algorithm** (Algoritma Pencarian dan Evaluasi Ruang Keadaan) untuk mencari titik keputusan optimal dari rentang nilai input sensor.
 
